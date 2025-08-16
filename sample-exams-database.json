@@ -1,0 +1,409 @@
+{
+  "esami": {
+    "informatica": {
+      "nome": "Fondamenti di Informatica",
+      "descrizione": "Corso base di informatica e programmazione",
+      "argomenti": {
+        "programmazione": {
+          "nome": "Programmazione e Algoritmi",
+          "domande": [
+            {
+              "id": 1,
+              "question": "Quale di questi è un principio fondamentale della programmazione orientata agli oggetti?",
+              "options": ["Incapsulamento", "Procedimento", "Linearità", "Sequenzialità"],
+              "correctAnswer": 0
+            },
+            {
+              "id": 2,
+              "question": "Cosa significa l'acronimo OOP?",
+              "options": ["Object Oriented Programming", "Online Operating Platform", "Open Office Project", "Optimal Operation Process"],
+              "correctAnswer": 0
+            },
+            {
+              "id": 3,
+              "question": "In un ciclo for, cosa rappresenta la variabile di controllo?",
+              "options": ["Il numero di iterazioni", "La condizione di uscita", "Il contatore delle ripetizioni", "Tutte le precedenti"],
+              "correctAnswer": 3
+            },
+            {
+              "id": 4,
+              "question": "Quale struttura dati implementa il principio LIFO?",
+              "options": ["Array", "Lista", "Stack", "Queue"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 5,
+              "question": "Cos'è la ricorsione in programmazione?",
+              "options": ["Un ciclo infinito", "Una funzione che chiama se stessa", "Un errore di compilazione", "Un tipo di variabile"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "strutture_dati": {
+          "nome": "Strutture Dati",
+          "domande": [
+            {
+              "id": 6,
+              "question": "Quale struttura dati offre accesso casuale agli elementi in tempo O(1)?",
+              "options": ["Lista collegata", "Array", "Albero binario", "Grafo"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 7,
+              "question": "In un albero binario di ricerca, dove vengono inseriti i valori minori?",
+              "options": ["A destra", "A sinistra", "Al centro", "In ordine casuale"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 8,
+              "question": "Quale è la complessità temporale della ricerca in un hash table nel caso medio?",
+              "options": ["O(n)", "O(log n)", "O(1)", "O(n²)"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 9,
+              "question": "Cos'è un grafo orientato?",
+              "options": ["Un grafo con cicli", "Un grafo con archi direzionali", "Un grafo connesso", "Un grafo planare"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "database": {
+          "nome": "Database Relazionali",
+          "domande": [
+            {
+              "id": 10,
+              "question": "Cosa identifica univocamente una riga in una tabella?",
+              "options": ["Foreign Key", "Primary Key", "Index", "Constraint"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 11,
+              "question": "Quale comando SQL viene usato per recuperare dati?",
+              "options": ["INSERT", "UPDATE", "SELECT", "DELETE"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 12,
+              "question": "Cos'è la normalizzazione in un database?",
+              "options": ["Backup dei dati", "Processo per ridurre la ridondanza", "Creazione di indici", "Ottimizzazione delle query"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 13,
+              "question": "Quale tipo di JOIN restituisce solo le righe che hanno match in entrambe le tabelle?",
+              "options": ["LEFT JOIN", "RIGHT JOIN", "INNER JOIN", "OUTER JOIN"],
+              "correctAnswer": 2
+            }
+          ]
+        }
+      }
+    },
+    "matematica": {
+      "nome": "Matematica per l'Informatica",
+      "descrizione": "Matematica discreta e logica",
+      "argomenti": {
+        "logica": {
+          "nome": "Logica Matematica",
+          "domande": [
+            {
+              "id": 20,
+              "question": "Quale di queste è una tautologia?",
+              "options": ["p ∧ ¬p", "p ∨ ¬p", "p → p", "p ↔ ¬p"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 21,
+              "question": "In logica proposizionale, cosa significa p → q?",
+              "options": ["p se e solo se q", "p e q", "p o q", "se p allora q"],
+              "correctAnswer": 3
+            },
+            {
+              "id": 22,
+              "question": "Quando è falsa l'implicazione p → q?",
+              "options": ["Mai", "Quando p è vera e q è falsa", "Quando p è falsa", "Quando q è vera"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 23,
+              "question": "Cos'è una contraddizione in logica?",
+              "options": ["Una formula sempre vera", "Una formula sempre falsa", "Una formula a volte vera", "Una formula indefinita"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "insiemi": {
+          "nome": "Teoria degli Insiemi",
+          "domande": [
+            {
+              "id": 24,
+              "question": "Cos'è l'insieme vuoto?",
+              "options": ["Un insieme con un elemento", "Un insieme senza elementi", "Un insieme infinito", "Un insieme non definito"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 25,
+              "question": "Se A = {1, 2, 3} e B = {2, 3, 4}, qual è A ∩ B?",
+              "options": ["{1, 2, 3, 4}", "{2, 3}", "{1}", "{4}"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 26,
+              "question": "Qual è la cardinalità dell'insieme delle parti di {a, b}?",
+              "options": ["2", "3", "4", "8"],
+              "correctAnswer": 2
+            }
+          ]
+        },
+        "grafi": {
+          "nome": "Teoria dei Grafi",
+          "domande": [
+            {
+              "id": 27,
+              "question": "Cos'è il grado di un vertice in un grafo?",
+              "options": ["Il numero di cammini", "Il numero di archi incidenti", "Il numero di cicli", "La distanza dal centro"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 28,
+              "question": "Un grafo si dice connesso quando:",
+              "options": ["Ha almeno un ciclo", "Tutti i vertici hanno grado pari", "Esiste un cammino tra ogni coppia di vertici", "Ha n-1 archi"],
+              "correctAnswer": 2
+            }
+          ]
+        }
+      }
+    },
+    "sistemi_operativi": {
+      "nome": "Sistemi Operativi",
+      "descrizione": "Gestione processi, memoria e file system",
+      "argomenti": {
+        "processi": {
+          "nome": "Gestione dei Processi",
+          "domande": [
+            {
+              "id": 30,
+              "question": "Cos'è un processo in un sistema operativo?",
+              "options": ["Un file eseguibile", "Un programma in esecuzione", "Una porzione di memoria", "Un comando"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 31,
+              "question": "Quale algoritmo di scheduling favorisce i processi più brevi?",
+              "options": ["FIFO", "Round Robin", "SJF (Shortest Job First)", "Priority Scheduling"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 32,
+              "question": "Cos'è un deadlock?",
+              "options": ["Un processo terminato", "Un blocco reciproco di processi", "Un errore di memoria", "Un processo prioritario"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 33,
+              "question": "Quale delle seguenti NON è una condizione necessaria per il deadlock?",
+              "options": ["Mutua esclusione", "Hold and wait", "Preemption", "Attesa circolare"],
+              "correctAnswer": 2
+            }
+          ]
+        },
+        "memoria": {
+          "nome": "Gestione della Memoria",
+          "domande": [
+            {
+              "id": 34,
+              "question": "Cos'è la memoria virtuale?",
+              "options": ["Memoria RAM aggiuntiva", "Tecnica per estendere la memoria fisica", "Memoria per i processi virtuali", "Cache del processore"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 35,
+              "question": "Cosa succede durante un page fault?",
+              "options": ["La pagina viene caricata dal disco", "Il processo termina", "La memoria si resetta", "Il sistema si blocca"],
+              "correctAnswer": 0
+            },
+            {
+              "id": 36,
+              "question": "Quale algoritmo di sostituzione pagine è considerato ottimale?",
+              "options": ["FIFO", "LRU", "OPT (Optimal)", "Clock"],
+              "correctAnswer": 2
+            }
+          ]
+        },
+        "file_system": {
+          "nome": "File System",
+          "domande": [
+            {
+              "id": 37,
+              "question": "Cos'è un inode in un file system Unix?",
+              "options": ["Un tipo di file", "Una struttura dati che contiene metadati del file", "Una directory", "Un comando"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 38,
+              "question": "Quale di questi NON è un tipo di file in Unix?",
+              "options": ["File regolare", "Directory", "Link simbolico", "File virtuale"],
+              "correctAnswer": 3
+            }
+          ]
+        }
+      }
+    },
+    "reti": {
+      "nome": "Reti di Calcolatori",
+      "descrizione": "Protocolli, architetture di rete e sicurezza",
+      "argomenti": {
+        "protocolli": {
+          "nome": "Protocolli di Rete",
+          "domande": [
+            {
+              "id": 40,
+              "question": "Quale protocollo opera al livello di trasporto?",
+              "options": ["HTTP", "TCP", "IP", "Ethernet"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 41,
+              "question": "Qual è la porta standard per HTTP?",
+              "options": ["21", "25", "80", "443"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 42,
+              "question": "Cosa significa TCP?",
+              "options": ["Transfer Control Protocol", "Transmission Control Protocol", "Transport Connection Protocol", "Terminal Control Protocol"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 43,
+              "question": "Quale protocollo è connectionless?",
+              "options": ["TCP", "UDP", "FTP", "SMTP"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "osi_model": {
+          "nome": "Modello OSI",
+          "domande": [
+            {
+              "id": 44,
+              "question": "Quanti livelli ha il modello OSI?",
+              "options": ["5", "6", "7", "8"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 45,
+              "question": "A quale livello OSI opera il protocollo IP?",
+              "options": ["Livello 2 (Data Link)", "Livello 3 (Network)", "Livello 4 (Transport)", "Livello 5 (Session)"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 46,
+              "question": "Qual è il livello più alto del modello OSI?",
+              "options": ["Transport", "Session", "Presentation", "Application"],
+              "correctAnswer": 3
+            }
+          ]
+        },
+        "sicurezza": {
+          "nome": "Sicurezza di Rete",
+          "domande": [
+            {
+              "id": 47,
+              "question": "Cos'è la crittografia simmetrica?",
+              "options": ["Due chiavi diverse", "Una sola chiave per cifrare e decifrare", "Nessuna chiave", "Chiavi generate casualmente"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 48,
+              "question": "Cosa significa HTTPS?",
+              "options": ["HTTP Secure", "HTTP Server", "HTTP System", "HTTP Standard"],
+              "correctAnswer": 0
+            },
+            {
+              "id": 49,
+              "question": "Qual è lo scopo di un firewall?",
+              "options": ["Accelerare la rete", "Filtrare il traffico di rete", "Comprimere i dati", "Crittografare le comunicazioni"],
+              "correctAnswer": 1
+            }
+          ]
+        }
+      }
+    },
+    "ingegneria_software": {
+      "nome": "Ingegneria del Software",
+      "descrizione": "Metodologie di sviluppo e gestione progetti",
+      "argomenti": {
+        "metodologie": {
+          "nome": "Metodologie di Sviluppo",
+          "domande": [
+            {
+              "id": 50,
+              "question": "Quale metodologia segue il principio 'fail fast, fail often'?",
+              "options": ["Waterfall", "Agile", "V-Model", "Spiral"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 51,
+              "question": "Cos'è uno Sprint in Scrum?",
+              "options": ["Un bug critico", "Un periodo di sviluppo di 1-4 settimane", "Un tipo di test", "Una riunione"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 52,
+              "question": "Nel modello Waterfall, quando si esegue il testing?",
+              "options": ["Durante tutto il progetto", "Solo alla fine", "All'inizio", "Mai"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "testing": {
+          "nome": "Testing del Software",
+          "domande": [
+            {
+              "id": 53,
+              "question": "Cos'è il testing black-box?",
+              "options": ["Testing del codice sorgente", "Testing senza conoscere l'implementazione", "Testing degli errori", "Testing automatico"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 54,
+              "question": "Quale tipo di testing verifica l'integrazione tra moduli?",
+              "options": ["Unit testing", "Integration testing", "System testing", "Acceptance testing"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 55,
+              "question": "Cos'è la code coverage?",
+              "options": ["Numero di righe di codice", "Percentuale di codice testato", "Numero di bug trovati", "Tempo di esecuzione dei test"],
+              "correctAnswer": 1
+            }
+          ]
+        },
+        "design_patterns": {
+          "nome": "Design Patterns",
+          "domande": [
+            {
+              "id": 56,
+              "question": "Il pattern Singleton garantisce:",
+              "options": ["Thread safety", "Una sola istanza di una classe", "Ereditarietà multipla", "Polimorfismo"],
+              "correctAnswer": 1
+            },
+            {
+              "id": 57,
+              "question": "Quale pattern separa l'interfaccia dall'implementazione?",
+              "options": ["Singleton", "Factory", "Bridge", "Observer"],
+              "correctAnswer": 2
+            },
+            {
+              "id": 58,
+              "question": "Il pattern MVC sta per:",
+              "options": ["Model View Controller", "Multiple View Component", "Main Value Container", "Method Variable Class"],
+              "correctAnswer": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}
